@@ -1,6 +1,6 @@
 import time
 import uuid
-from src.infrastructure.database import log_transaction_metrics
+from src.infrastructure.database import log_transaction
 # Imports futurs des modules de tes coéquipiers
 # from src.defense.normalizer import normalize_text
 # from src.safety.anonymizer import anonymize_data
@@ -34,7 +34,7 @@ async def run_security_pipeline(raw_prompt: str, client_ip: str = "127.0.0.1") -
     latency_total_ms = (time.perf_counter() - start_total) * 1000
 
     # Enregistrement automatique dans SQLite (database.py)
-    await log_transaction_metrics({
+    await log_transaction({
         "request_id": request_id,
         "client_ip": client_ip,
         "target_model": "simulation-llm",

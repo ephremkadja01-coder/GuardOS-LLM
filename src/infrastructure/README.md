@@ -25,7 +25,7 @@ Dans le cadre de la mise en place de l'architecture Backend et de la collecte de
 * **Orchestration asynchrone et séparation des rôles :** Concevoir une architecture modulaire permettant d'intégrer simultanément les modules de défense (`normalizer.py`), de conformité (`anonymizer.py`) et d'interface (`UI`) sans conflits de code.
 
 ### 2. Ce que j'ai appris
-* **Data Engineering appliqué à la Data Science :** Avant d'analyser la performance d'un système IA, il est essentiel de construire un pipeline de collecte fiable. La mise en place de SQLite (`aiosqlite`) permet désormais de capturer en temps réel les métriques clés (latences par étape, taux de blocage, statuts HTTP) pour de futures analyses statistiques.
+* **Data Engineering appliqué à la Data Science :** Avant d'analyser la performance d'un système IA, il est essentiel de construire une pipeline de collecte fiable. La mise en place de SQLite (`aiosqlite`) permet désormais de capturer en temps réel les métriques clés (latences par étape, taux de blocage, statuts HTTP) pour de futures analyses statistiques.
 * **Développement d'API modernes avec FastAPI :** Maîtrise de la validation des données avec `Pydantic`, gestion du cycle de vie de l'application (`lifespan` pour initialiser la base de données au démarrage) et configuration du **CORS** pour sécuriser les échanges avec le frontend.
 * **Collaboration Git en équipe :** Structuration d'un dépôt propre (exclusion des bases de données locales via `.gitignore`, commits explicites) pour faciliter l'intégration continue entre coéquipiers.
 *

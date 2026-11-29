@@ -12,10 +12,10 @@ import time
 async def lifespan(app: FastAPI):
     # Démarrage : création des tables SQLite si inexistantes
     # await init_db()
-    print("🚀 GuardOS LLM Server démarré et prêt.")
+    print(" GuardOS LLM Server démarré et prêt.")
     yield
     # Arrêt : fermeture propre des connexions
-    print("🛑 Arrêt du serveur GuardOS LLM.")
+    print(" Arrêt du serveur GuardOS LLM.")
 
 app = FastAPI(
     title="GuardOS LLM Proxy",
